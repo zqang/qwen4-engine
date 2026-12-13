@@ -92,20 +92,33 @@ The design limit on this card is about 285 tok/s (all GPU reads at 80 % of 912 G
 ## Requirements
 
 - **Windows x64.** The model reader uses Win32 file mapping and the build uses MSVC; Linux needs a small port.
-- **NVIDIA GPU with compute capability 8.6 or newer** (RTX 30, 40 or 50 series) and **12 GB VRAM or more**. The binary
-  holds sm_86 code and PTX. On an RTX 50 series card the driver compiles the PTX at the first start (slow once; the
-  driver caches the result). The expert cache is sized from free VRAM, so a card with more VRAM gets a larger cache.
+- **NVIDIA GPU with compute capability 8.6 or newer** (RTX 30, 40 or 50 series) and **12 GB VRAM or more**. A source
+  build holds sm_86 code and PTX; on an RTX 50 series card the driver compiles the PTX at the first start (slow once;
+  the driver caches the result). The release binary also holds sm_120 code for RTX 50 series cards. The expert cache is sized from free VRAM, so a card with more VRAM gets a larger cache.
 - **RAM:** q4e pins about 16 GiB of RAM for the experts. Use 32 GB at minimum; it was tested with 96 GB.
-- **Build tools:** Visual Studio 2022 with the C++ desktop workload, and CUDA Toolkit 13.5. A driver that supports
-  CUDA 13.5.
+- **Driver:** an NVIDIA driver with CUDA 13 support. Built and tested with 621.47.
+- **To build from source:** Visual Studio 2022 with the C++ desktop workload, and CUDA Toolkit 13.5.
 - **Model:** Qwen4-35B-A3B UD-IQ4_XS, both GGUF shards in one folder. q4e refuses any other file. These pass
   `q4e check-model`:
   - [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF), folder `UD-IQ4_XS` (the official
-    quantisation; same tensor layout, not benchmarked separately).
+    quantisation; same tensor layout; its numbers are under Results).
   - [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF), folder
     `UD-IQ4_XS` (the file all results above come from).
 
 ## Build
+
+### Prebuilt binary
+
+[Releases](https://github.com/zqang/qwen4-engine/releases) has `q4e.exe` for Windows x64. It needs only the NVIDIA
+driver (no Visual Studio, no CUDA Toolkit). It holds sm_86 code, sm_86 PTX and sm_120 code, built with:
+
+```bat
+build.bat build\q4e.exe "NVEXTRA=-gencode arch=compute_120,code=sm_120"
+```
+
+Check the download against `SHA256SUMS.txt`, for example `certutil -hashfile q4e-v0.1.0-win-x64.zip SHA256`.
+
+### From source
 
 `build.bat` loads Visual Studio 2022 Community and CUDA 13.5 from their default folders; edit its two paths if yours
 differ. Then, in the project folder:
@@ -185,4 +198,6 @@ MIT, see [LICENSE](LICENSE). Third-party parts keep their own licenses:
   template, tool-call grammar and parser, sampler) follow llama.cpp's behaviour and code, under the same license.
 - `ref/vendor/ggufq/`: from llama.cpp's gguf-py, MIT (`ref/vendor/ggufq/LICENSE`).
 - `tests/data/`: subsets of GSM8K (OpenAI, MIT) and MMLU (Hendrycks et al., MIT).
+- `q4e.exe` links the NVIDIA CUDA Runtime (`cudart_static.lib`) and the MSVC runtime statically; the CUDA Runtime is
+  under the NVIDIA CUDA Toolkit EULA, not under MIT.
 - Model weights are not included; see the model cards for their license.
