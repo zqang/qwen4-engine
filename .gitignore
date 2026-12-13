@@ -1,0 +1,10 @@
+build/
+/data/
+__pycache__/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+.claude/

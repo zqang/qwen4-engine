@@ -1,0 +1,3010 @@
+{
+ "loading_health": {
+  "status": 503,
+  "content_type": "application/json; charset=utf-8",
+  "body": {
+   "error": {
+    "message": "Loading model",
+    "type": "unavailable_error",
+    "code": 503
+   }
+  }
+ },
+ "cases": [
+  {
+   "method": "GET",
+   "path": "/health",
+   "request": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "status": "ok"
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/v1/models",
+   "request": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "models": [
+     {
+      "name": "qwen4-golden",
+      "model": "qwen4-golden",
+      "modified_at": "",
+      "size": "",
+      "digest": "",
+      "type": "model",
+      "description": "",
+      "tags": [
+       ""
+      ],
+      "capabilities": [
+       "completion"
+      ],
+      "parameters": "",
+      "details": {
+       "parent_model": "",
+       "format": "gguf",
+       "family": "",
+       "families": [
+        ""
+       ],
+       "parameter_size": "",
+       "quantization_level": ""
+      }
+     }
+    ],
+    "object": "list",
+    "data": [
+     {
+      "id": "qwen4-golden",
+      "aliases": [
+       "qwen4-golden"
+      ],
+      "tags": [],
+      "object": "model",
+      "architecture": {
+       "input_modalities": [
+        "text"
+       ],
+       "output_modalities": [
+        "text"
+       ]
+      },
+      "created": 1797143930,
+      "owned_by": "llamacpp",
+      "meta": {
+       "vocab_type": 2,
+       "n_vocab": 248320,
+       "n_ctx": 8192,
+       "n_ctx_train": 1048576,
+       "n_embd": 2048,
+       "n_params": 56376690560,
+       "size": 32025533952,
+       "ftype": "IQ4_XS - 4.25 bpw"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/models",
+   "request": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "models": [
+     {
+      "name": "qwen4-golden",
+      "model": "qwen4-golden",
+      "modified_at": "",
+      "size": "",
+      "digest": "",
+      "type": "model",
+      "description": "",
+      "tags": [
+       ""
+      ],
+      "capabilities": [
+       "completion"
+      ],
+      "parameters": "",
+      "details": {
+       "parent_model": "",
+       "format": "gguf",
+       "family": "",
+       "families": [
+        ""
+       ],
+       "parameter_size": "",
+       "quantization_level": ""
+      }
+     }
+    ],
+    "object": "list",
+    "data": [
+     {
+      "id": "qwen4-golden",
+      "aliases": [
+       "qwen4-golden"
+      ],
+      "tags": [],
+      "object": "model",
+      "architecture": {
+       "input_modalities": [
+        "text"
+       ],
+       "output_modalities": [
+        "text"
+       ]
+      },
+      "created": 1797143930,
+      "owned_by": "llamacpp",
+      "meta": {
+       "vocab_type": 2,
+       "n_vocab": 248320,
+       "n_ctx": 8192,
+       "n_ctx_train": 1048576,
+       "n_embd": 2048,
+       "n_params": 56376690560,
+       "size": 32025533952,
+       "ftype": "IQ4_XS - 4.25 bpw"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/props",
+   "request": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "default_generation_settings": {
+     "params": {
+      "seed": 4294967295,
+      "temperature": 1.0,
+      "dynatemp_range": 0.0,
+      "dynatemp_exponent": 1.0,
+      "top_k": 20,
+      "top_p": 0.949999988079071,
+      "min_p": 0.05000000074505806,
+      "top_n_sigma": -1.0,
+      "xtc_probability": 0.0,
+      "xtc_threshold": 0.10000000149011612,
+      "typical_p": 1.0,
+      "repeat_last_n": 64,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "dry_multiplier": 0.0,
+      "dry_base": 1.75,
+      "dry_allowed_length": 2,
+      "dry_penalty_last_n": 64,
+      "mirostat": 0,
+      "mirostat_tau": 5.0,
+      "mirostat_eta": 0.10000000149011612,
+      "adaptive_target": -1.0,
+      "adaptive_decay": 0.8999999761581421,
+      "max_tokens": -1,
+      "n_predict": -1,
+      "n_keep": 0,
+      "n_discard": 0,
+      "ignore_eos": false,
+      "stream": false,
+      "n_probs": 0,
+      "min_keep": 0,
+      "chat_format": "Content-only",
+      "reasoning_format": "none",
+      "reasoning_in_content": false,
+      "generation_prompt": "",
+      "samplers": [
+       "penalties",
+       "dry",
+       "top_n_sigma",
+       "top_k",
+       "typ_p",
+       "top_p",
+       "min_p",
+       "xtc",
+       "temperature"
+      ],
+      "speculative.types": "none",
+      "timings_per_token": false,
+      "post_sampling_probs": false,
+      "backend_sampling": false,
+      "lora": []
+     },
+     "n_ctx": 8192
+    },
+    "total_slots": 1,
+    "model_alias": "qwen4-golden",
+    "model_ftype": "IQ4_XS - 4.25 bpw",
+    "model_path": "C:/llama/models/qwen4-35b-a3b-abliterated/Qwen4-35B-A3B-abliterated-UD-IQ4_XS-00001-of-00002.gguf",
+    "modalities": {
+     "vision": false,
+     "video": false,
+     "audio": false
+    },
+    "media_marker": "<__media_MSCupJCx4iDYEGRwCyqWfamZddZ8HIA8__>",
+    "endpoint_slots": true,
+    "endpoint_props": false,
+    "endpoint_metrics": false,
+    "ui": false,
+    "ui_settings": {},
+    "chat_template": "{#- Qwen4 Jinja chat template for compatibility only. Deliberate omissions:\n    - tool-result ordering is limited to text-only runs with explicit tool_call_id.\n      Media runs keep input order: HF collects media before rendering this template.\n      Missing/null tool_call_id never falls back to id: newer HF versions strip null\n      fields before rendering, so these cases cannot be distinguished here.\n      For full Python ordering semantics, reorder messages before media collection.\n    - tool_calls[].function.arguments is only read as a dict; other types cause exceptions.\n    - no anti-injection: the encoder tokenizes data with allow_special=false, so message\n      text can never become a control token. A flat string cannot express that, and\n      re-tokenizing it does not reproduce the encoder's token ids -- use the Qwen4\n      tokenizer's apply_chat_template(tokenize=True) for exact ids.\n    - the generation blocks (return_assistant_tokens_mask) cover a whole assistant\n      body; the encoder additionally masks out media placeholders inside it.\n-#}\n{%- macro render_content(content) -%}\n    {%- if content is string -%}\n        {{- content -}}\n    {%- elif content is iterable and content is not mapping -%}\n        {%- for item in content -%}\n            {%- if item is string -%}\n                {{- item -}}\n            {%- elif item.get('type') == 'text' -%}\n                {{- item.get('text', '') | default('', true) -}}\n            {%- elif item.get('type') in ('image', 'image_url') -%}\n                {{- '<|vision_start|><|image_pad|><|vision_end|>' -}}\n            {%- elif item.get('type') in ('video', 'video_url') -%}\n                {{- '<|vision_start|><|video_pad|><|vision_end|>' -}}\n            {%- elif item.get('type') in ('audio', 'audio_url') -%}\n                {{- '<|audio_start|><|audio_pad|><|audio_end|>' -}}\n            {%- else -%}\n                {{- raise_exception('Unexpected content part type ' ~ item.get('type') ~ '. Supported types are text, image, image_url, video, video_url, audio and audio_url.') -}}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- elif content is not none -%}\n        {{- content | tojson -}}\n    {%- endif -%}\n{%- endmacro -%}\n{%- macro render_reasoning(reasoning) -%}\n    {%- if reasoning is string -%}\n        {{- reasoning -}}\n    {%- elif reasoning is iterable and reasoning is not mapping -%}\n        {%- for item in reasoning -%}\n            {%- if item is string -%}\n                {{- item -}}\n            {%- elif item.get('type') in (none, 'text') -%}\n                {{- item.get('text', '') | default('', true) -}}\n            {%- else -%}\n                {{- item | tojson -}}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- elif reasoning is not none -%}\n        {{- reasoning | tojson -}}\n    {%- endif -%}\n{%- endmacro -%}\n{%- macro render_tools(tools) -%}\n    {{- '# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\\n' -}}\n    {%- for tool in tools -%}\n        {%- if tool is not mapping -%}\n            {{- raise_exception('Unexpected tool spec ' ~ tool ~ '. Expected a function schema dict.') -}}\n        {%- elif tool.get('type') == 'function' and 'function' in tool -%}\n            {{- tool | tojson -}}\n        {%- elif 'function' in tool -%}\n            {{- ({'type': 'function', 'function': tool['function']}) | tojson -}}\n        {%- else -%}\n            {{- ({'type': 'function', 'function': tool}) | tojson -}}\n        {%- endif -%}\n        {{- '\\n' -}}\n    {%- endfor -%}\n    {{- '</tools>\\n\\nIf you choose to call a function, use exactly this format:\\n' -}}\n    {{- '<tool_call>\\n<function={function-name}>\\n<parameter={parameter-name}>\\n{parameter-value}\\n</parameter>\\n</function>\\n</tool_call>' -}}\n{%- endmacro -%}\n{%- macro render_tool_calls(tool_calls) -%}\n    {%- for tool_call in tool_calls -%}\n        {%- if tool_call.function is mapping -%}\n            {%- set name = tool_call.function.get('name', '') -%}\n            {%- set arguments = tool_call.function.get('arguments') -%}\n        {%- else -%}\n            {%- set name = tool_call.get('name', '') -%}\n            {%- set arguments = tool_call.get('arguments') -%}\n        {%- endif -%}\n        {{- '<tool_call>\\n<function=' ~ name ~ '>\\n' -}}\n        {%- if arguments is mapping -%}\n            {%- for arg_name, arg_value in arguments | items -%}\n                {{- '<parameter=' ~ (arg_name if arg_name is string else arg_name | tojson) ~ '>\\n' -}}\n                {{- arg_value if arg_value is string else arg_value | tojson -}}\n                {{- '\\n</parameter>\\n' -}}\n            {%- endfor -%}\n        {%- elif arguments is not none and (arguments is not string or (arguments | trim) != '')  -%}\n            {{- raise_exception('Unexpected argument types. Expected dict.') -}}\n        {%- endif -%}\n        {{- '</function>\\n</tool_call>' -}}\n    {%- endfor -%}\n{%- endmacro -%}\n{%- set enable_thinking = enable_thinking | default(none) -%}\n{%- if enable_thinking is not none and enable_thinking is not boolean -%}\n    {{- raise_exception('Unexpected enable_thinking ' ~ enable_thinking ~ '. Expected true, false or none.') -}}\n{%- endif -%}\n{%- set reasoning_effort = reasoning_effort | default(none) -%}\n{%- if reasoning_effort is not none and reasoning_effort not in ('xhigh', 'high', 'low', 'off') -%}\n    {{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported efforts are xhigh, high, low and off.') -}}\n{%- endif -%}\n{%- if enable_thinking is none -%}\n    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}\n{%- elif enable_thinking -%}\n    {%- if reasoning_effort == 'off' -%}\n        {{- raise_exception('Conflicting thinking settings: enable_thinking=true with reasoning_effort=off.') -}}\n    {%- endif -%}\n    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}\n{%- else -%}\n    {%- if reasoning_effort is not none and reasoning_effort != 'off' -%}\n        {{- raise_exception('Conflicting thinking settings: enable_thinking=false with reasoning_effort=' ~ reasoning_effort ~ '.') -}}\n    {%- endif -%}\n    {%- set effort = 'off' -%}\n{%- endif -%}\n{%- set preserve_thinking = preserve_thinking | default(true) -%}\n{%- if preserve_thinking is not none and preserve_thinking is not boolean -%}\n    {{- raise_exception('Unexpected preserve_thinking ' ~ preserve_thinking ~ '. Expected true, false or none.') -}}\n{%- endif -%}\n{%- set preserve_thinking = true if preserve_thinking is none else preserve_thinking -%}\n{{- '<|im_start|>system\\n' + 'Reasoning effort is set to ' + effort + '.' -}}\n{%- if tools -%}\n    {{- '\\n\\n' -}}\n    {{- render_tools(tools) -}}\n{%- endif -%}\n{{- '<|im_end|>\\n' -}}\n{#- Sort text-only tool-result runs only when every explicit tool_call_id resolves. -#}\n{%- set order = namespace(messages=[], call_ids=[], pending=[], unresolved=false) -%}\n{%- for message in messages + [none] -%}\n    {%- if message is none or message.get('role') != 'tool' -%}\n        {%- if not order.unresolved -%}\n            {%- set order.pending = order.pending | sort(attribute='position') -%}\n        {%- endif -%}\n        {%- for item in order.pending -%}\n            {%- set order.messages = order.messages + [item.message] -%}\n        {%- endfor -%}\n        {%- set order.pending = [] -%}\n        {%- set order.unresolved = false -%}\n        {%- if message is not none -%}\n            {%- if message.get('role') == 'assistant' -%}\n                {%- set order.call_ids = [] -%}\n                {%- for call in message.get('tool_calls') or [] -%}\n                    {%- if call is mapping and call.get('id') is not none -%}\n                        {%- set order.call_ids = order.call_ids + [call.id | string] -%}\n                    {%- endif -%}\n                {%- endfor -%}\n            {%- endif -%}\n            {%- set order.messages = order.messages + [message] -%}\n        {%- endif -%}\n    {%- else -%}\n        {#- Do not reorder media independently of the processor's already-collected inputs. -#}\n        {%- set content = message.get('content') -%}\n        {%- if content is iterable and content is not string and content is not mapping -%}\n            {%- for part in content -%}\n                {%- if part is not string and (part is not mapping or part.get('type') != 'text') -%}\n                    {%- set order.unresolved = true -%}\n                {%- endif -%}\n            {%- endfor -%}\n        {%- elif content is not none and content is not string -%}\n            {%- set order.unresolved = true -%}\n        {%- endif -%}\n        {%- set cid = message.get('tool_call_id') -%}\n        {%- set match = namespace(position=none) -%}\n        {%- for call_id in order.call_ids -%}\n            {%- if cid is not none and call_id == (cid | string) and match.position is none -%}\n                {%- set match.position = loop.index0 -%}\n            {%- endif -%}\n        {%- endfor -%}\n        {%- if match.position is none -%}\n            {%- set order.unresolved = true -%}\n        {%- endif -%}\n        {%- set order.pending = order.pending + [{'position': match.position, 'message': message}] -%}\n    {%- endif -%}\n{%- endfor -%}\n{%- set messages = order.messages -%}\n{#- with preserve_thinking=false, reasoning survives only on and after the last user turn -#}\n{%- set ns = namespace(last_user=-1) -%}\n{%- if not preserve_thinking -%}\n    {%- for message in messages -%}\n        {%- if message.get('role') == 'user' -%}\n            {%- set ns.last_user = loop.index0 -%}\n        {%- endif -%}\n    {%- endfor -%}\n{%- endif -%}\n{%- for message in messages -%}\n    {%- set role = 'system' if message.get('role') == 'developer' else message.get('role') -%}\n    {%- if role in ('system', 'user') -%}\n        {{- '<|im_start|>' + role + '\\n' + render_content(message.get('content')) + '<|im_end|>\\n' -}}\n    {%- elif role == 'assistant' -%}\n        {%- if not preserve_thinking and loop.index0 < ns.last_user -%}\n            {%- set reasoning = '' -%}\n        {%- elif 'reasoning_content' in message -%}\n            {%- set reasoning = render_reasoning(message['reasoning_content']) | trim -%}\n        {%- elif 'reasoning' in message -%}\n            {%- set reasoning = render_reasoning(message['reasoning']) | trim -%}\n        {%- else -%}\n            {%- set reasoning = '' -%}\n        {%- endif -%}\n        {%- set content = render_content(message.get('content')) | trim -%}\n        {{- '<|im_start|>assistant\\n' -}}\n        {%- generation -%}\n        {{- '<think>' + reasoning + '</think>' + content -}}\n        {%- if message.get('tool_calls') -%}\n            {{- render_tool_calls(message['tool_calls']) -}}\n        {%- endif -%}\n        {{- '<|im_end|>' -}}\n        {%- endgeneration -%}\n        {{- '\\n' -}}\n    {%- elif role == 'tool' -%}\n        {{- '<|im_start|>tool\\n' + render_content(message.get('content')) + '\\n<|im_end|>\\n' -}}\n    {%- else -%}\n        {{- raise_exception('Unexpected message role ' ~ message.get('role') ~ '. Supported roles are system, developer, user, assistant and tool.') -}}\n    {%- endif -%}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{- '<|im_start|>assistant\\n' -}}\n    {{- '<think>' -}}\n    {%- if effort == 'off' -%}\n        {{- '</think>' -}}\n    {%- endif -%}\n{%- endif -%}",
+    "chat_template_caps": {
+     "supports_object_arguments": true,
+     "supports_parallel_tool_calls": true,
+     "supports_preserve_reasoning": true,
+     "supports_reasoning_effort": true,
+     "supports_string_content": true,
+     "supports_system_role": true,
+     "supports_tool_calls": true,
+     "supports_tools": true,
+     "supports_typed_content": true,
+     "reasoning_effort_levels": [
+      "low",
+      "high",
+      "xhigh"
+     ],
+     "reasoning_effort_rejected": [
+      "minimal",
+      "medium",
+      "max"
+     ]
+    },
+    "bos_token": ",",
+    "eos_token": "<|im_end|>",
+    "build_info": "b13171-88405c1af",
+    "is_sleeping": false,
+    "cors_proxy_enabled": false
+   }
+  },
+  {
+   "method": "GET",
+   "path": "/nope",
+   "request": null,
+   "status": 404,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "error": {
+     "message": "File Not Found",
+     "type": "not_found_error",
+     "code": 404
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "reasoning_content": "The user wants a greeting in exactly five words. Let me"
+      }
+     }
+    ],
+    "created": 1797143932,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 12,
+     "prompt_tokens": 28,
+     "total_tokens": 40,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "id": "chatcmpl-x6YiH3xwIfPy0DFZSgLtFuSlMk6pE9AE",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 28,
+     "prompt_ms": 1087.526,
+     "prompt_per_token_ms": 38.84021428571429,
+     "prompt_per_second": 25.74651088801555,
+     "predicted_n": 12,
+     "predicted_ms": 1183.974,
+     "predicted_per_token_ms": 107.634,
+     "predicted_per_second": 9.290744560269061
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello there, friend!"
+      }
+     }
+    ],
+    "created": 1797143933,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 6,
+     "prompt_tokens": 29,
+     "total_tokens": 35,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "id": "chatcmpl-QQ5i4cjQigDL8dybLVzR0bcpfhUVMdTY",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 29,
+     "prompt_ms": 791.553,
+     "prompt_per_token_ms": 27.294931034482758,
+     "prompt_per_second": 36.63683922617942,
+     "predicted_n": 6,
+     "predicted_ms": 531.99,
+     "predicted_per_token_ms": 106.398,
+     "predicted_per_second": 9.398672907385476
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    },
+    "stream": true
+   },
+   "status": 200,
+   "content_type": "text/event-stream",
+   "events": [
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":null}}],\"created\":1797143933,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"Hello\"}}],\"created\":1797143933,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" there\"}}],\"created\":1797143933,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\"}}],\"created\":1797143934,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" friend\"}}],\"created\":1797143934,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"!\"}}],\"created\":1797143934,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"delta\":{}}],\"created\":1797143934,\"id\":\"chatcmpl-e3s23kVtMA5hXld5ykUfIY2sma7tL5mX\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\",\"timings\":{\"cache_n\":25,\"prompt_n\":4,\"prompt_ms\":163.325,\"prompt_per_token_ms\":40.83125,\"prompt_per_second\":24.49104546150314,\"predicted_n\":6,\"predicted_ms\":470.425,\"predicted_per_token_ms\":94.08500000000001,\"predicted_per_second\":10.62868682574268}}",
+    "[DONE]"
+   ],
+   "other_lines": []
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "stream": true,
+    "stream_options": {
+     "include_usage": true
+    }
+   },
+   "status": 200,
+   "content_type": "text/event-stream",
+   "events": [
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":null}}],\"created\":1797143934,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\"The\"}}],\"created\":1797143934,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" user\"}}],\"created\":1797143934,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" wants\"}}],\"created\":1797143934,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" a\"}}],\"created\":1797143934,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" greeting\"}}],\"created\":1797143934,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" in\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" exactly\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" five\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" words\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\".\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" Let\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"reasoning_content\":\" me\"}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":\"length\",\"index\":0,\"delta\":{}}],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[],\"created\":1797143935,\"id\":\"chatcmpl-24Ei0LaWOq7jRBSDaVlW187oHqPOCZMM\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\",\"usage\":{\"completion_tokens\":12,\"prompt_tokens\":28,\"total_tokens\":40,\"prompt_tokens_details\":{\"cached_tokens\":24}},\"timings\":{\"cache_n\":24,\"prompt_n\":4,\"prompt_ms\":164.256,\"prompt_per_token_ms\":41.064,\"prompt_per_second\":24.352230664328854,\"predicted_n\":12,\"predicted_ms\":1085.656,\"predicted_per_token_ms\":98.696,\"predicted_per_second\":10.132122882386318}}",
+    "[DONE]"
+   ],
+   "other_lines": []
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    },
+    "stop": [
+     "hello",
+     "Hello"
+    ]
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": ""
+      }
+     }
+    ],
+    "created": 1797143935,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 1,
+     "prompt_tokens": 29,
+     "total_tokens": 30,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-yqxfSmtCKHLb2IfMkJ4SHbjsimfGtIQs",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 184.593,
+     "prompt_per_token_ms": 46.14825,
+     "prompt_per_second": 21.669294068572484,
+     "predicted_n": 1,
+     "predicted_ms": 0.001,
+     "predicted_per_token_ms": 0.0,
+     "predicted_per_second": 0.0
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    },
+    "stop": "Hello",
+    "stream": true
+   },
+   "status": 200,
+   "content_type": "text/event-stream",
+   "events": [
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":null}}],\"created\":1797143936,\"id\":\"chatcmpl-gpm9ydNMBqknu6LDblaVlwdAFanygn9e\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\",\"timings\":{\"cache_n\":25,\"prompt_n\":4,\"prompt_ms\":182.87,\"prompt_per_token_ms\":45.7175,\"prompt_per_second\":21.873462022201565,\"predicted_n\":1,\"predicted_ms\":0.001,\"predicted_per_token_ms\":0.0,\"predicted_per_second\":0.0}}",
+    "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"delta\":{}}],\"created\":1797143936,\"id\":\"chatcmpl-gpm9ydNMBqknu6LDblaVlwdAFanygn9e\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\",\"timings\":{\"cache_n\":25,\"prompt_n\":4,\"prompt_ms\":182.87,\"prompt_per_token_ms\":45.7175,\"prompt_per_second\":21.873462022201565,\"predicted_n\":1,\"predicted_ms\":0.001,\"predicted_per_token_ms\":0.0,\"predicted_per_second\":0.0}}",
+    "[DONE]"
+   ],
+   "other_lines": []
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 1,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello"
+      }
+     }
+    ],
+    "created": 1797143936,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 1,
+     "prompt_tokens": 29,
+     "total_tokens": 30,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-QCEp4otxnDtj8Mj02Jbd33F1nHQ1P2mq",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 180.909,
+     "prompt_per_token_ms": 45.22725,
+     "prompt_per_second": 22.110563874655213,
+     "predicted_n": 1,
+     "predicted_ms": 0.001,
+     "predicted_per_token_ms": 0.0,
+     "predicted_per_second": 0.0
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the weather in Paris for 3 days? Use the tool."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 60,
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "description": "Current weather for a city.",
+       "parameters": {
+        "type": "object",
+        "properties": {
+         "city": {
+          "type": "string"
+         },
+         "days": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "city"
+        ]
+       }
+      }
+     }
+    ],
+    "tool_choice": "required",
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "type": "function",
+         "function": {
+          "name": "get_weather",
+          "arguments": "{\"city\":\"Paris\",\"days\":3}"
+         },
+         "id": "PJmFHPriIX6nGyWfd6Z1lSZtbQlVmbnV"
+        }
+       ]
+      }
+     }
+    ],
+    "created": 1797143944,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 38,
+     "prompt_tokens": 190,
+     "total_tokens": 228,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "id": "chatcmpl-5ZrcfFDmOgKuhBhr8j16qEtXG3uqRrc8",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 190,
+     "prompt_ms": 4109.315,
+     "prompt_per_token_ms": 21.627973684210524,
+     "prompt_per_second": 46.23641653170906,
+     "predicted_n": 38,
+     "predicted_ms": 4043.682,
+     "predicted_per_token_ms": 109.2887027027027,
+     "predicted_per_second": 9.150076588614041
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the weather in Paris for 3 days? Use the tool."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 60,
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "description": "Current weather for a city.",
+       "parameters": {
+        "type": "object",
+        "properties": {
+         "city": {
+          "type": "string"
+         },
+         "days": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "city"
+        ]
+       }
+      }
+     }
+    ],
+    "tool_choice": "required",
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    },
+    "stream": true,
+    "stream_options": {
+     "include_usage": true
+    }
+   },
+   "status": 200,
+   "content_type": "text/event-stream",
+   "events": [
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":null}}],\"created\":1797143944,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"id\":\"Tpm21SncfkcUeW4609SkHHobBUYEXK9F\",\"type\":\"function\",\"function\":{\"name\":\"get_weather\",\"arguments\":\"{\"}}]}}],\"created\":1797143945,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"function\":{\"arguments\":\"\\\"city\\\":\"}}]}}],\"created\":1797143945,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"function\":{\"arguments\":\"\\\"Paris\"}}]}}],\"created\":1797143946,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"function\":{\"arguments\":\"\\\"\"}}]}}],\"created\":1797143946,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"function\":{\"arguments\":\",\\\"days\\\":\"}}]}}],\"created\":1797143946,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"function\":{\"arguments\":\"3\"}}]}}],\"created\":1797143947,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"tool_calls\":[{\"index\":0,\"function\":{\"arguments\":\"}\"}}]}}],\"created\":1797143947,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[{\"finish_reason\":\"tool_calls\",\"index\":0,\"delta\":{}}],\"created\":1797143948,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\"}",
+    "{\"choices\":[],\"created\":1797143948,\"id\":\"chatcmpl-ZnnszRsZCBCugWhpus5abxBR7pGF135Y\",\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion.chunk\",\"usage\":{\"completion_tokens\":38,\"prompt_tokens\":190,\"total_tokens\":228,\"prompt_tokens_details\":{\"cached_tokens\":186}},\"timings\":{\"cache_n\":186,\"prompt_n\":4,\"prompt_ms\":177.785,\"prompt_per_token_ms\":44.44625,\"prompt_per_second\":22.49908597463228,\"predicted_n\":38,\"predicted_ms\":3561.873,\"predicted_per_token_ms\":96.26683783783784,\"predicted_per_second\":10.387793163877543}}",
+    "[DONE]"
+   ],
+   "other_lines": []
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the weather in Paris for 3 days? Use the tool."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 8,
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "description": "Current weather for a city.",
+       "parameters": {
+        "type": "object",
+        "properties": {
+         "city": {
+          "type": "string"
+         },
+         "days": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "city"
+        ]
+       }
+      }
+     }
+    ],
+    "tool_choice": "none",
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "<tool_call>\n<function=get_weather>\n"
+      }
+     }
+    ],
+    "created": 1797143948,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 8,
+     "prompt_tokens": 190,
+     "total_tokens": 198,
+     "prompt_tokens_details": {
+      "cached_tokens": 186
+     }
+    },
+    "id": "chatcmpl-43RYUnutC9ecduhh31y7QklBB5zZEzPL",
+    "timings": {
+     "cache_n": 186,
+     "prompt_n": 4,
+     "prompt_ms": 165.194,
+     "prompt_per_token_ms": 41.2985,
+     "prompt_per_second": 24.213954501979494,
+     "predicted_n": 8,
+     "predicted_ms": 645.104,
+     "predicted_per_token_ms": 92.15771428571429,
+     "predicted_per_second": 10.850963565564621
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "model": "anything",
+    "seed": 5,
+    "top_k": 1,
+    "n": 1,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello there, friend!"
+      }
+     }
+    ],
+    "created": 1797143949,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 6,
+     "prompt_tokens": 29,
+     "total_tokens": 35,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-clJFSlCjC1dNs6vd26H1rQPFJ9tjvScL",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 159.832,
+     "prompt_per_token_ms": 39.958,
+     "prompt_per_second": 25.026277591471047,
+     "predicted_n": 6,
+     "predicted_ms": 446.087,
+     "predicted_per_token_ms": 89.2174,
+     "predicted_per_second": 11.208575905596891
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "n": 2
+   },
+   "status": 400,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "error": {
+     "code": 400,
+     "message": "Field 'n': Value must be between 1 <= value <= 1, but got 2",
+     "type": "invalid_request_error"
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "logprobs": true,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello there, friend!"
+      },
+      "logprobs": {
+       "content": [
+        {
+         "id": 9419,
+         "token": "Hello",
+         "bytes": [
+          72,
+          101,
+          108,
+          108,
+          111
+         ],
+         "logprob": -0.3239426910877228,
+         "top_logprobs": [
+          {
+           "id": 9419,
+           "token": "Hello",
+           "bytes": [
+            72,
+            101,
+            108,
+            108,
+            111
+           ],
+           "logprob": -0.3239426910877228
+          },
+          {
+           "id": 18103,
+           "token": "Hey",
+           "bytes": [
+            72,
+            101,
+            121
+           ],
+           "logprob": -1.9817357063293457
+          },
+          {
+           "id": 88621,
+           "token": "Greetings",
+           "bytes": [
+            71,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103,
+            115
+           ],
+           "logprob": -2.6720187664031982
+          },
+          {
+           "id": 12675,
+           "token": "Hi",
+           "bytes": [
+            72,
+            105
+           ],
+           "logprob": -4.022663593292236
+          },
+          {
+           "id": 1,
+           "token": "\"",
+           "bytes": [
+            34
+           ],
+           "logprob": -4.187214374542236
+          },
+          {
+           "id": 40,
+           "token": "I",
+           "bytes": [
+            73
+           ],
+           "logprob": -4.4148335456848145
+          },
+          {
+           "id": 43478,
+           "token": "Nice",
+           "bytes": [
+            78,
+            105,
+            99,
+            101
+           ],
+           "logprob": -5.156418323516846
+          },
+          {
+           "id": 91986,
+           "token": "Warm",
+           "bytes": [
+            87,
+            97,
+            114,
+            109
+           ],
+           "logprob": -5.461624622344971
+          },
+          {
+           "id": 21251,
+           "token": " Hello",
+           "bytes": [
+            32,
+            72,
+            101,
+            108,
+            108,
+            111
+           ],
+           "logprob": -6.223922252655029
+          },
+          {
+           "id": 31759,
+           "token": "Happy",
+           "bytes": [
+            72,
+            97,
+            112,
+            112,
+            121
+           ],
+           "logprob": -6.446694850921631
+          },
+          {
+           "id": 26659,
+           "token": " Hey",
+           "bytes": [
+            32,
+            72,
+            101,
+            121
+           ],
+           "logprob": -6.985682964324951
+          },
+          {
+           "id": 90838,
+           "token": " greetings",
+           "bytes": [
+            32,
+            103,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103,
+            115
+           ],
+           "logprob": -7.253393650054932
+          },
+          {
+           "id": 14773,
+           "token": "Good",
+           "bytes": [
+            71,
+            111,
+            111,
+            100
+           ],
+           "logprob": -7.370607852935791
+          },
+          {
+           "id": 93170,
+           "token": "Friendly",
+           "bytes": [
+            70,
+            114,
+            105,
+            101,
+            110,
+            100,
+            108,
+            121
+           ],
+           "logprob": -7.707590579986572
+          },
+          {
+           "id": 16737,
+           "token": "Sal",
+           "bytes": [
+            83,
+            97,
+            108
+           ],
+           "logprob": -7.951834201812744
+          },
+          {
+           "id": 86130,
+           "token": "\"G",
+           "bytes": [
+            34,
+            71
+           ],
+           "logprob": -7.953916072845459
+          },
+          {
+           "id": 332,
+           "token": "**",
+           "bytes": [
+            42,
+            42
+           ],
+           "logprob": -7.991705417633057
+          },
+          {
+           "id": 76759,
+           "token": ">Hello",
+           "bytes": [
+            62,
+            72,
+            101,
+            108,
+            108,
+            111
+           ],
+           "logprob": -8.103026390075684
+          },
+          {
+           "id": 40719,
+           "token": " greeting",
+           "bytes": [
+            32,
+            103,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103
+           ],
+           "logprob": -8.175408363342285
+          },
+          {
+           "id": 6825,
+           "token": "\"I",
+           "bytes": [
+            34,
+            73
+           ],
+           "logprob": -8.239286422729492
+          }
+         ]
+        },
+        {
+         "id": 1017,
+         "token": " there",
+         "bytes": [
+          32,
+          116,
+          104,
+          101,
+          114,
+          101
+         ],
+         "logprob": -0.6543141007423401,
+         "top_logprobs": [
+          {
+           "id": 1017,
+           "token": " there",
+           "bytes": [
+            32,
+            116,
+            104,
+            101,
+            114,
+            101
+           ],
+           "logprob": -0.6543141007423401
+          },
+          {
+           "id": 11,
+           "token": ",",
+           "bytes": [
+            44
+           ],
+           "logprob": -0.8095226883888245
+          },
+          {
+           "id": 494,
+           "token": " from",
+           "bytes": [
+            32,
+            102,
+            114,
+            111,
+            109
+           ],
+           "logprob": -3.544945001602173
+          },
+          {
+           "id": 0,
+           "token": "!",
+           "bytes": [
+            33
+           ],
+           "logprob": -5.150035858154297
+          },
+          {
+           "id": 13,
+           "token": ".",
+           "bytes": [
+            46
+           ],
+           "logprob": -9.346736907958984
+          },
+          {
+           "id": 321,
+           "token": " and",
+           "bytes": [
+            32,
+            97,
+            110,
+            100
+           ],
+           "logprob": -9.452346801757812
+          },
+          {
+           "id": 6217,
+           "token": " nice",
+           "bytes": [
+            32,
+            110,
+            105,
+            99,
+            101
+           ],
+           "logprob": -9.96253490447998
+          },
+          {
+           "id": 4099,
+           "token": " friend",
+           "bytes": [
+            32,
+            102,
+            114,
+            105,
+            101,
+            110,
+            100
+           ],
+           "logprob": -10.024028778076172
+          },
+          {
+           "id": 821,
+           "token": " my",
+           "bytes": [
+            32,
+            109,
+            121
+           ],
+           "logprob": -10.090507507324219
+          },
+          {
+           "id": 1495,
+           "token": " again",
+           "bytes": [
+            32,
+            97,
+            103,
+            97,
+            105,
+            110
+           ],
+           "logprob": -10.393638610839844
+          },
+          {
+           "id": 23492,
+           "token": " dear",
+           "bytes": [
+            32,
+            100,
+            101,
+            97,
+            114
+           ],
+           "logprob": -10.627400398254395
+          },
+          {
+           "id": 17977,
+           "token": "there",
+           "bytes": [
+            116,
+            104,
+            101,
+            114,
+            101
+           ],
+           "logprob": -10.867947578430176
+          },
+          {
+           "id": 310,
+           "token": " to",
+           "bytes": [
+            32,
+            116,
+            111
+           ],
+           "logprob": -11.500843048095703
+          },
+          {
+           "id": 4627,
+           "token": " friends",
+           "bytes": [
+            32,
+            102,
+            114,
+            105,
+            101,
+            110,
+            100,
+            115
+           ],
+           "logprob": -11.918893814086914
+          },
+          {
+           "id": 3733,
+           "token": "There",
+           "bytes": [
+            84,
+            104,
+            101,
+            114,
+            101
+           ],
+           "logprob": -11.951642990112305
+          },
+          {
+           "id": 16200,
+           "token": " lovely",
+           "bytes": [
+            32,
+            108,
+            111,
+            118,
+            101,
+            108,
+            121
+           ],
+           "logprob": -12.196622848510742
+          },
+          {
+           "id": 6818,
+           "token": " myself",
+           "bytes": [
+            32,
+            109,
+            121,
+            115,
+            101,
+            108,
+            102
+           ],
+           "logprob": -12.393755912780762
+          },
+          {
+           "id": 2532,
+           "token": " There",
+           "bytes": [
+            32,
+            84,
+            104,
+            101,
+            114,
+            101
+           ],
+           "logprob": -12.428483009338379
+          },
+          {
+           "id": 12456,
+           "token": " indeed",
+           "bytes": [
+            32,
+            105,
+            110,
+            100,
+            101,
+            101,
+            100
+           ],
+           "logprob": -12.460566520690918
+          },
+          {
+           "id": 10794,
+           "token": " wonderful",
+           "bytes": [
+            32,
+            119,
+            111,
+            110,
+            100,
+            101,
+            114,
+            102,
+            117,
+            108
+           ],
+           "logprob": -12.516745567321777
+          }
+         ]
+        },
+        {
+         "id": 11,
+         "token": ",",
+         "bytes": [
+          44
+         ],
+         "logprob": -0.0011082469718530774,
+         "top_logprobs": [
+          {
+           "id": 11,
+           "token": ",",
+           "bytes": [
+            44
+           ],
+           "logprob": -0.0011082469718530774
+          },
+          {
+           "id": 0,
+           "token": "!",
+           "bytes": [
+            33
+           ],
+           "logprob": -7.135124206542969
+          },
+          {
+           "id": 494,
+           "token": " from",
+           "bytes": [
+            32,
+            102,
+            114,
+            111,
+            109
+           ],
+           "logprob": -8.381376266479492
+          },
+          {
+           "id": 13,
+           "token": ".",
+           "bytes": [
+            46
+           ],
+           "logprob": -9.912073135375977
+          },
+          {
+           "id": 321,
+           "token": " and",
+           "bytes": [
+            32,
+            97,
+            110,
+            100
+           ],
+           "logprob": -12.241193771362305
+          },
+          {
+           "id": 821,
+           "token": " my",
+           "bytes": [
+            32,
+            109,
+            121
+           ],
+           "logprob": -12.48714542388916
+          },
+          {
+           "id": 3242,
+           "token": " today",
+           "bytes": [
+            32,
+            116,
+            111,
+            100,
+            97,
+            121
+           ],
+           "logprob": -12.590082168579102
+          },
+          {
+           "id": 303,
+           "token": " in",
+           "bytes": [
+            32,
+            105,
+            110
+           ],
+           "logprob": -12.872842788696289
+          },
+          {
+           "id": 1892,
+           "token": " —",
+           "bytes": [
+            32,
+            226,
+            128,
+            148
+           ],
+           "logprob": -13.178054809570312
+          },
+          {
+           "id": 248046,
+           "token": "",
+           "bytes": [],
+           "logprob": -13.29813003540039
+          },
+          {
+           "id": 6217,
+           "token": " nice",
+           "bytes": [
+            32,
+            110,
+            105,
+            99,
+            101
+           ],
+           "logprob": -13.547857284545898
+          },
+          {
+           "id": 310,
+           "token": " to",
+           "bytes": [
+            32,
+            116,
+            111
+           ],
+           "logprob": -13.918416976928711
+          },
+          {
+           "id": 3808,
+           "token": " across",
+           "bytes": [
+            32,
+            97,
+            99,
+            114,
+            111,
+            115,
+            115
+           ],
+           "logprob": -13.958381652832031
+          },
+          {
+           "id": 4099,
+           "token": " friend",
+           "bytes": [
+            32,
+            102,
+            114,
+            105,
+            101,
+            110,
+            100
+           ],
+           "logprob": -14.0133056640625
+          },
+          {
+           "id": 383,
+           "token": " on",
+           "bytes": [
+            32,
+            111,
+            110
+           ],
+           "logprob": -14.056352615356445
+          },
+          {
+           "id": 318,
+           "token": " (",
+           "bytes": [
+            32,
+            40
+           ],
+           "logprob": -14.166114807128906
+          },
+          {
+           "id": 23492,
+           "token": " dear",
+           "bytes": [
+            32,
+            100,
+            101,
+            97,
+            114
+           ],
+           "logprob": -14.425477981567383
+          },
+          {
+           "id": 16200,
+           "token": " lovely",
+           "bytes": [
+            32,
+            108,
+            111,
+            118,
+            101,
+            108,
+            121
+           ],
+           "logprob": -14.490945816040039
+          },
+          {
+           "id": 6818,
+           "token": " myself",
+           "bytes": [
+            32,
+            109,
+            121,
+            115,
+            101,
+            108,
+            102
+           ],
+           "logprob": -14.504424095153809
+          },
+          {
+           "id": 10794,
+           "token": " wonderful",
+           "bytes": [
+            32,
+            119,
+            111,
+            110,
+            100,
+            101,
+            114,
+            102,
+            117,
+            108
+           ],
+           "logprob": -14.533403396606445
+          }
+         ]
+        },
+        {
+         "id": 4099,
+         "token": " friend",
+         "bytes": [
+          32,
+          102,
+          114,
+          105,
+          101,
+          110,
+          100
+         ],
+         "logprob": -0.3076346814632416,
+         "top_logprobs": [
+          {
+           "id": 4099,
+           "token": " friend",
+           "bytes": [
+            32,
+            102,
+            114,
+            105,
+            101,
+            110,
+            100
+           ],
+           "logprob": -0.3076346814632416
+          },
+          {
+           "id": 1204,
+           "token": " how",
+           "bytes": [
+            32,
+            104,
+            111,
+            119
+           ],
+           "logprob": -2.5534040927886963
+          },
+          {
+           "id": 821,
+           "token": " my",
+           "bytes": [
+            32,
+            109,
+            121
+           ],
+           "logprob": -2.73311448097229
+          },
+          {
+           "id": 6217,
+           "token": " nice",
+           "bytes": [
+            32,
+            110,
+            105,
+            99,
+            101
+           ],
+           "logprob": -2.852022409439087
+          },
+          {
+           "id": 1603,
+           "token": " good",
+           "bytes": [
+            32,
+            103,
+            111,
+            111,
+            100
+           ],
+           "logprob": -3.1462388038635254
+          },
+          {
+           "id": 599,
+           "token": " have",
+           "bytes": [
+            32,
+            104,
+            97,
+            118,
+            101
+           ],
+           "logprob": -5.569044589996338
+          },
+          {
+           "id": 23492,
+           "token": " dear",
+           "bytes": [
+            32,
+            100,
+            101,
+            97,
+            114
+           ],
+           "logprob": -5.764153003692627
+          },
+          {
+           "id": 424,
+           "token": " it",
+           "bytes": [
+            32,
+            105,
+            116
+           ],
+           "logprob": -6.077167987823486
+          },
+          {
+           "id": 353,
+           "token": " I",
+           "bytes": [
+            32,
+            73
+           ],
+           "logprob": -6.337355136871338
+          },
+          {
+           "id": 10794,
+           "token": " wonderful",
+           "bytes": [
+            32,
+            119,
+            111,
+            110,
+            100,
+            101,
+            114,
+            102,
+            117,
+            108
+           ],
+           "logprob": -6.365667819976807
+          },
+          {
+           "id": 16200,
+           "token": " lovely",
+           "bytes": [
+            32,
+            108,
+            111,
+            118,
+            101,
+            108,
+            121
+           ],
+           "logprob": -6.372286319732666
+          },
+          {
+           "id": 2235,
+           "token": " old",
+           "bytes": [
+            32,
+            111,
+            108,
+            100
+           ],
+           "logprob": -6.7620015144348145
+          },
+          {
+           "id": 4627,
+           "token": " friends",
+           "bytes": [
+            32,
+            102,
+            114,
+            105,
+            101,
+            110,
+            100,
+            115
+           ],
+           "logprob": -6.949038028717041
+          },
+          {
+           "id": 2172,
+           "token": " great",
+           "bytes": [
+            32,
+            103,
+            114,
+            101,
+            97,
+            116
+           ],
+           "logprob": -6.972410678863525
+          },
+          {
+           "id": 11321,
+           "token": " friendly",
+           "bytes": [
+            32,
+            102,
+            114,
+            105,
+            101,
+            110,
+            100,
+            108,
+            121
+           ],
+           "logprob": -7.3397393226623535
+          },
+          {
+           "id": 49665,
+           "token": " sunshine",
+           "bytes": [
+            32,
+            115,
+            117,
+            110,
+            115,
+            104,
+            105,
+            110,
+            101
+           ],
+           "logprob": -7.6254353523254395
+          },
+          {
+           "id": 3769,
+           "token": " hope",
+           "bytes": [
+            32,
+            104,
+            111,
+            112,
+            101
+           ],
+           "logprob": -7.647282123565674
+          },
+          {
+           "id": 15252,
+           "token": " glad",
+           "bytes": [
+            32,
+            103,
+            108,
+            97,
+            100
+           ],
+           "logprob": -7.865158557891846
+          },
+          {
+           "id": 6037,
+           "token": " beautiful",
+           "bytes": [
+            32,
+            98,
+            101,
+            97,
+            117,
+            116,
+            105,
+            102,
+            117,
+            108
+           ],
+           "logprob": -8.209562301635742
+          },
+          {
+           "id": 10252,
+           "token": " welcome",
+           "bytes": [
+            32,
+            119,
+            101,
+            108,
+            99,
+            111,
+            109,
+            101
+           ],
+           "logprob": -8.653813362121582
+          }
+         ]
+        },
+        {
+         "id": 0,
+         "token": "!",
+         "bytes": [
+          33
+         ],
+         "logprob": -0.1333942711353302,
+         "top_logprobs": [
+          {
+           "id": 0,
+           "token": "!",
+           "bytes": [
+            33
+           ],
+           "logprob": -0.1333942711353302
+          },
+          {
+           "id": 13,
+           "token": ".",
+           "bytes": [
+            46
+           ],
+           "logprob": -2.862001419067383
+          },
+          {
+           "id": 11,
+           "token": ",",
+           "bytes": [
+            44
+           ],
+           "logprob": -2.935697555541992
+          },
+          {
+           "id": 314,
+           "token": " of",
+           "bytes": [
+            32,
+            111,
+            102
+           ],
+           "logprob": -4.411144256591797
+          },
+          {
+           "id": 3242,
+           "token": " today",
+           "bytes": [
+            32,
+            116,
+            111,
+            100,
+            97,
+            121
+           ],
+           "logprob": -7.32833194732666
+          },
+          {
+           "id": 2218,
+           "token": "—",
+           "bytes": [
+            226,
+            128,
+            148
+           ],
+           "logprob": -8.322418212890625
+          },
+          {
+           "id": 1204,
+           "token": " how",
+           "bytes": [
+            32,
+            104,
+            111,
+            119
+           ],
+           "logprob": -8.422158241271973
+          },
+          {
+           "id": 248046,
+           "token": "",
+           "bytes": [],
+           "logprob": -8.632502555847168
+          },
+          {
+           "id": 8687,
+           "token": "!\"",
+           "bytes": [
+            33,
+            34
+           ],
+           "logprob": -8.992920875549316
+          },
+          {
+           "id": 40719,
+           "token": " greeting",
+           "bytes": [
+            32,
+            103,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103
+           ],
+           "logprob": -9.20590877532959
+          },
+          {
+           "id": 6217,
+           "token": " nice",
+           "bytes": [
+            32,
+            110,
+            105,
+            99,
+            101
+           ],
+           "logprob": -9.275224685668945
+          },
+          {
+           "id": 109266,
+           "token": "你好",
+           "bytes": [
+            228,
+            189,
+            160,
+            229,
+            165,
+            189
+           ],
+           "logprob": -9.292987823486328
+          },
+          {
+           "id": 90838,
+           "token": " greetings",
+           "bytes": [
+            32,
+            103,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103,
+            115
+           ],
+           "logprob": -9.313346862792969
+          },
+          {
+           "id": 12456,
+           "token": " indeed",
+           "bytes": [
+            32,
+            105,
+            110,
+            100,
+            101,
+            101,
+            100
+           ],
+           "logprob": -9.42291259765625
+          },
+          {
+           "id": 1892,
+           "token": " —",
+           "bytes": [
+            32,
+            226,
+            128,
+            148
+           ],
+           "logprob": -9.566591262817383
+          },
+          {
+           "id": 10252,
+           "token": " welcome",
+           "bytes": [
+            32,
+            119,
+            101,
+            108,
+            99,
+            111,
+            109,
+            101
+           ],
+           "logprob": -10.074056625366211
+          },
+          {
+           "id": 321,
+           "token": " and",
+           "bytes": [
+            32,
+            97,
+            110,
+            100
+           ],
+           "logprob": -10.149310111999512
+          },
+          {
+           "id": 599,
+           "token": " have",
+           "bytes": [
+            32,
+            104,
+            97,
+            118,
+            101
+           ],
+           "logprob": -10.33852767944336
+          },
+          {
+           "id": 488,
+           "token": " you",
+           "bytes": [
+            32,
+            121,
+            111,
+            117
+           ],
+           "logprob": -10.523038864135742
+          },
+          {
+           "id": 494,
+           "token": " from",
+           "bytes": [
+            32,
+            102,
+            114,
+            111,
+            109
+           ],
+           "logprob": -10.828741073608398
+          }
+         ]
+        },
+        {
+         "id": 248046,
+         "token": "",
+         "bytes": [],
+         "logprob": -0.7120557427406311,
+         "top_logprobs": [
+          {
+           "id": 248046,
+           "token": "",
+           "bytes": [],
+           "logprob": -0.7120557427406311
+          },
+          {
+           "id": 27917,
+           "token": " Nice",
+           "bytes": [
+            32,
+            78,
+            105,
+            99,
+            101
+           ],
+           "logprob": -1.622191071510315
+          },
+          {
+           "id": 2500,
+           "token": " How",
+           "bytes": [
+            32,
+            72,
+            111,
+            119
+           ],
+           "logprob": -1.7818609476089478
+          },
+          {
+           "id": 469,
+           "token": " G",
+           "bytes": [
+            32,
+            71
+           ],
+           "logprob": -2.964634418487549
+          },
+          {
+           "id": 7441,
+           "token": " Good",
+           "bytes": [
+            32,
+            71,
+            111,
+            111,
+            100
+           ],
+           "logprob": -3.134268283843994
+          },
+          {
+           "id": 19553,
+           "token": " Welcome",
+           "bytes": [
+            32,
+            87,
+            101,
+            108,
+            99,
+            111,
+            109,
+            101
+           ],
+           "logprob": -4.462090015411377
+          },
+          {
+           "id": 8252,
+           "token": " Great",
+           "bytes": [
+            32,
+            71,
+            114,
+            101,
+            97,
+            116
+           ],
+           "logprob": -4.750866413116455
+          },
+          {
+           "id": 20375,
+           "token": " Hi",
+           "bytes": [
+            32,
+            72,
+            105
+           ],
+           "logprob": -5.063440799713135
+          },
+          {
+           "id": 90838,
+           "token": " greetings",
+           "bytes": [
+            32,
+            103,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103,
+            115
+           ],
+           "logprob": -5.836981296539307
+          },
+          {
+           "id": 17228,
+           "token": " Hope",
+           "bytes": [
+            32,
+            72,
+            111,
+            112,
+            101
+           ],
+           "logprob": -5.844494342803955
+          },
+          {
+           "id": 11893,
+           "token": " Have",
+           "bytes": [
+            32,
+            72,
+            97,
+            118,
+            101
+           ],
+           "logprob": -5.946110248565674
+          },
+          {
+           "id": 26659,
+           "token": " Hey",
+           "bytes": [
+            32,
+            72,
+            101,
+            121
+           ],
+           "logprob": -6.107555866241455
+          },
+          {
+           "id": 109266,
+           "token": "你好",
+           "bytes": [
+            228,
+            189,
+            160,
+            229,
+            165,
+            189
+           ],
+           "logprob": -6.779534816741943
+          },
+          {
+           "id": 21251,
+           "token": " Hello",
+           "bytes": [
+            32,
+            72,
+            101,
+            108,
+            108,
+            111
+           ],
+           "logprob": -6.7828450202941895
+          },
+          {
+           "id": 65574,
+           "token": " Wonderful",
+           "bytes": [
+            32,
+            87,
+            111,
+            110,
+            100,
+            101,
+            114,
+            102,
+            117,
+            108
+           ],
+           "logprob": -7.16476583480835
+          },
+          {
+           "id": 353,
+           "token": " I",
+           "bytes": [
+            32,
+            73
+           ],
+           "logprob": -7.41623067855835
+          },
+          {
+           "id": 25677,
+           "token": " ",
+           "bytes": [
+            32,
+            240,
+            159,
+            152
+           ],
+           "logprob": -7.4413018226623535
+          },
+          {
+           "id": 10875,
+           "token": " Today",
+           "bytes": [
+            32,
+            84,
+            111,
+            100,
+            97,
+            121
+           ],
+           "logprob": -7.843763828277588
+          },
+          {
+           "id": 62192,
+           "token": " Lovely",
+           "bytes": [
+            32,
+            76,
+            111,
+            118,
+            101,
+            108,
+            121
+           ],
+           "logprob": -7.967492580413818
+          },
+          {
+           "id": 88621,
+           "token": "Greetings",
+           "bytes": [
+            71,
+            114,
+            101,
+            101,
+            116,
+            105,
+            110,
+            103,
+            115
+           ],
+           "logprob": -8.13265323638916
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "created": 1797143950,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 6,
+     "prompt_tokens": 29,
+     "total_tokens": 35,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-tTH1jA5PBqa0JWZ9FlUdrF5ryKq0f19J",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 159.67,
+     "prompt_per_token_ms": 39.9175,
+     "prompt_per_second": 25.05166906745162,
+     "predicted_n": 6,
+     "predicted_ms": 477.904,
+     "predicted_per_token_ms": 95.5808,
+     "predicted_per_second": 10.462352271585926
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12,
+    "response_format": {
+     "type": "json_object"
+    },
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "{ \"Hello there, my friend!\": \"greeting"
+      }
+     }
+    ],
+    "created": 1797143951,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 12,
+     "prompt_tokens": 29,
+     "total_tokens": 41,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-z0nzExzlpeeS4pDO5BLIjClKYTDj18Gu",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 197.022,
+     "prompt_per_token_ms": 49.2555,
+     "prompt_per_second": 20.302301265848484,
+     "predicted_n": 12,
+     "predicted_ms": 1193.866,
+     "predicted_per_token_ms": 108.53327272727273,
+     "predicted_per_second": 9.213764358814139
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 100000,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello there, friend!"
+      }
+     }
+    ],
+    "created": 1797143952,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 6,
+     "prompt_tokens": 29,
+     "total_tokens": 35,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-ku8m48yRIOccqPEsxnGxItBuQjLOCKD9",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 155.776,
+     "prompt_per_token_ms": 38.944,
+     "prompt_per_second": 25.677896466721446,
+     "predicted_n": 6,
+     "predicted_ms": 474.781,
+     "predicted_per_token_ms": 94.9562,
+     "predicted_per_second": 10.531171213675357
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+     }
+    ],
+    "temperature": 0,
+    "max_tokens": 12
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "reasoning_content": "The user has sent a huge repeated \"word word word...\""
+      }
+     }
+    ],
+    "created": 1797144045,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 12,
+     "prompt_tokens": 5023,
+     "total_tokens": 5035,
+     "prompt_tokens_details": {
+      "cached_tokens": 13
+     }
+    },
+    "id": "chatcmpl-yda4vnjA9vMehoJpIEkXpRyiEVms1XM9",
+    "timings": {
+     "cache_n": 13,
+     "prompt_n": 5010,
+     "prompt_ms": 92214.042,
+     "prompt_per_token_ms": 18.40599640718563,
+     "prompt_per_second": 54.33012035195247,
+     "predicted_n": 12,
+     "predicted_ms": 1109.494,
+     "predicted_per_token_ms": 100.8630909090909,
+     "predicted_per_second": 9.914429460637011
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "temperature": 0,
+    "max_tokens": 12
+   },
+   "status": 400,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "error": {
+     "code": 400,
+     "message": "'messages' is required",
+     "type": "invalid_request_error"
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": "{not json",
+   "status": 400,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "error": {
+     "code": 400,
+     "message": "[json.exception.parse_error.101] parse error at line 1, column 3: syntax error while parsing object key - invalid literal; last read: '{no'; expected string literal",
+     "type": "invalid_request_error"
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "max_tokens": 0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello"
+      }
+     }
+    ],
+    "created": 1797144045,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 1,
+     "prompt_tokens": 29,
+     "total_tokens": 30,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-UO5mMMQowVoRT80D5FyzWuXENonovnRb",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 151.224,
+     "prompt_per_token_ms": 37.806,
+     "prompt_per_second": 26.450827910913613,
+     "predicted_n": 1,
+     "predicted_ms": 0.001,
+     "predicted_per_token_ms": 0.0,
+     "predicted_per_second": 0.0
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/chat/completions",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ],
+    "max_completion_tokens": 3,
+    "temperature": 0,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "Hello there,"
+      }
+     }
+    ],
+    "created": 1797144046,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "chat.completion",
+    "usage": {
+     "completion_tokens": 3,
+     "prompt_tokens": 29,
+     "total_tokens": 32,
+     "prompt_tokens_details": {
+      "cached_tokens": 25
+     }
+    },
+    "id": "chatcmpl-7KJyZxxrHpSzpd1IeenFL5bj4TsqoaNZ",
+    "timings": {
+     "cache_n": 25,
+     "prompt_n": 4,
+     "prompt_ms": 160.377,
+     "prompt_per_token_ms": 40.09425,
+     "prompt_per_second": 24.941232221577906,
+     "predicted_n": 3,
+     "predicted_ms": 180.362,
+     "predicted_per_token_ms": 90.181,
+     "predicted_per_second": 11.088810281544893
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/completions",
+   "request": {
+    "prompt": "The capital of France is",
+    "temperature": 0,
+    "max_tokens": 6
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "text": " Paris. The capital of Germany",
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length"
+     }
+    ],
+    "created": 1797144047,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "text_completion",
+    "usage": {
+     "completion_tokens": 6,
+     "prompt_tokens": 5,
+     "total_tokens": 11,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "id": "chatcmpl-ZIkpS4dANozNEzzwYPYAxi0zEH9ohoyk",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 5,
+     "prompt_ms": 251.574,
+     "prompt_per_token_ms": 50.314800000000005,
+     "prompt_per_second": 19.874867832128913,
+     "predicted_n": 6,
+     "predicted_ms": 498.978,
+     "predicted_per_token_ms": 99.79560000000001,
+     "predicted_per_second": 10.02048186493192
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/completions",
+   "request": {
+    "prompt": "The capital of France is",
+    "temperature": 0,
+    "max_tokens": 6,
+    "stream": true
+   },
+   "status": 200,
+   "content_type": "text/event-stream",
+   "events": [
+    "{\"choices\":[{\"text\":\" Paris\",\"index\":0,\"logprobs\":null,\"finish_reason\":null}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\"}",
+    "{\"choices\":[{\"text\":\".\",\"index\":0,\"logprobs\":null,\"finish_reason\":null}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\"}",
+    "{\"choices\":[{\"text\":\" The\",\"index\":0,\"logprobs\":null,\"finish_reason\":null}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\"}",
+    "{\"choices\":[{\"text\":\" capital\",\"index\":0,\"logprobs\":null,\"finish_reason\":null}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\"}",
+    "{\"choices\":[{\"text\":\" of\",\"index\":0,\"logprobs\":null,\"finish_reason\":null}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\"}",
+    "{\"choices\":[{\"text\":\" Germany\",\"index\":0,\"logprobs\":null,\"finish_reason\":null}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\"}",
+    "{\"choices\":[{\"text\":\"\",\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\"}],\"created\":1797144047,\"model\":\"qwen4-golden\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"text_completion\",\"usage\":{\"completion_tokens\":6,\"prompt_tokens\":5,\"total_tokens\":11,\"prompt_tokens_details\":{\"cached_tokens\":1}},\"id\":\"chatcmpl-eIdW47fbh84y17hsTZLYXkQBQq37dJkB\",\"timings\":{\"cache_n\":1,\"prompt_n\":4,\"prompt_ms\":161.517,\"prompt_per_token_ms\":40.37925,\"prompt_per_second\":24.765194994954093,\"predicted_n\":6,\"predicted_ms\":484.254,\"predicted_per_token_ms\":96.8508,\"predicted_per_second\":10.32515993672742}}",
+    "[DONE]"
+   ],
+   "other_lines": []
+  },
+  {
+   "method": "POST",
+   "path": "/v1/completions",
+   "request": {
+    "prompt": "<|im_start|>user\nHi<|im_end|>\n<|im_start|>assistant\n<think></think>",
+    "temperature": 0,
+    "max_tokens": 6
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "choices": [
+     {
+      "text": "Hello! How can I help",
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "length"
+     }
+    ],
+    "created": 1797144048,
+    "model": "qwen4-golden",
+    "system_fingerprint": "b13171-88405c1af",
+    "object": "text_completion",
+    "usage": {
+     "completion_tokens": 6,
+     "prompt_tokens": 11,
+     "total_tokens": 17,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "id": "chatcmpl-eNIdZ5zUXGUvDtedGJwLGBqcRJBUiKTG",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 11,
+     "prompt_ms": 379.242,
+     "prompt_per_token_ms": 34.47654545454546,
+     "prompt_per_second": 29.00522621439608,
+     "predicted_n": 6,
+     "predicted_ms": 495.672,
+     "predicted_per_token_ms": 99.1344,
+     "predicted_per_second": 10.087315805613388
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/v1/embeddings",
+   "request": {
+    "input": "hello"
+   },
+   "status": 501,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "error": {
+     "code": 501,
+     "message": "This server does not support embeddings. Start it with `--embeddings`",
+     "type": "not_supported_error"
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/tokenize",
+   "request": {
+    "content": "Hello <|im_start|> world 東京"
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "tokens": [
+     9419,
+     220,
+     248045,
+     1814,
+     220,
+     115197
+    ]
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/tokenize",
+   "request": {
+    "content": "Hello <|im_start|> world",
+    "add_special": true,
+    "parse_special": false
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "tokens": [
+     9419,
+     79790,
+     316,
+     4747,
+     91,
+     29,
+     1814
+    ]
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/tokenize",
+   "request": {
+    "content": "Hi 東",
+    "with_pieces": true
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "tokens": [
+     {
+      "id": 12675,
+      "piece": "Hi"
+     },
+     {
+      "id": 220,
+      "piece": " "
+     },
+     {
+      "id": 97959,
+      "piece": "東"
+     }
+    ]
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/detokenize",
+   "request": {
+    "tokens": [
+     9707,
+     248045,
+     1879
+    ]
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "content": ".Q<|im_start|> input"
+   }
+  },
+  {
+   "method": "POST",
+   "path": "/apply-template",
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hello in five words."
+     }
+    ]
+   },
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "body": {
+    "prompt": "<|im_start|>system\nReasoning effort is set to high.<|im_end|>\n<|im_start|>user\nSay hello in five words.<|im_end|>\n<|im_start|>assistant\n<think>"
+   }
+  }
+ ]
+}
